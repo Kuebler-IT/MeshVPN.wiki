@@ -1,5 +1,3 @@
-# Tutorial
-
 ## Introduction
 This Tutorial explains how to build a simple MeshVPN network that consists of two Linux machines. It is assumed that you already have installed MeshVPN on these two machines, which will be called "Node A" and "Node B" from now on.
 
